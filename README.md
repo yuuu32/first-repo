@@ -1,2 +1,2 @@
 # first-repo
-learn how to create a repo
+Learn how to create a GitHub repository.
